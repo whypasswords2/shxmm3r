@@ -38,6 +38,9 @@ mv -f "shimrootfsmnt/root/noarch/usr/sbin/sh1mmer_main.sh" "oldsh1mmer.sh"
 mv -f "shimrootfsmnt/bootstrap/noarch/init_sh1mmer.sh" "oldsh1mmerinit.sh"
 cp "$pwd2/sh1mmer_main.sh" "shimrootfsmnt/root/noarch/usr/sbin/sh1mmer_main.sh"
 cp "$pwd2/init_sh1mmer.sh" "shimrootfsmnt/bootstrap/noarch/init_sh1mmer.sh"
+mkdir -p "shimrootfsmnt/root/noarch/modules" # shxmm3r+
+cp ./emudhroll.sh "shimrootfsmnt/root/noarch/modules"
+cp ./modules.sh "shimrootfsmnt/root/noarch/modules"
 mkdir -p "$MNT_SH1MMER/root/noarch/sbin/" # half the time this doesn't exist. make it. okay xmb9 ill listen to you
 mkdir "shimrootfsmnt/root/noarch/mrchromebox"
 mv "shimrootfsmnt/root/noarch/payloads/mrchromebox.sh" "shimrootfsmnt/root/noarch/mrchromebox/mrchromebox.sh"
